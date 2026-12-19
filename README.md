@@ -56,3 +56,7 @@ await plugin.saveThumbnailToFile(
 ```
 
 Supported time units are `.seconds`, `.milliseconds`, and `.microseconds`.
+
+## HarmonyOS
+
+The OHOS plugin supports local video files, file and byte output, JPEG/PNG encoding, and frame selection in microseconds. See ohos/NOTICE for provenance. The upstream example targets a newer SDK.

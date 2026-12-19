@@ -1,0 +1,8 @@
+{
+  "name": "fc_native_video_thumbnail",
+  "version": "1.0.0",
+  "main": "index.ets",
+  "dependencies": {
+    "@ohos/flutter_ohos": "file:libs/flutter.har"
+  }
+}
